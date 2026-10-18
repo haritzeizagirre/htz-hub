@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-15T20:47:30.619Z",
+  "updatedAt": "2026-10-18T18:37:25.218Z",
   "apps": [
     {
       "id": "score-viewer",
@@ -12,15 +12,15 @@
       "category": "deportes",
       "badge": "PRINCIPAL",
       "latest": {
-        "version": "2.0.17",
-        "versionCode": 18,
-        "publishedAt": "2026-10-15T20:47:30.619Z",
-        "apkUrl": "https://github.com/haritzeizagirre/htz-scoreviewer/releases/download/v2.0.17/htz-scoreviewer-v2.0.17.apk",
-        "size": 79548884,
-        "sha256": "af0d1fb46bc89e2ee265ba7acbc37bb8ea579a904574db3182065627dbcf88fd",
+        "version": "2.0.18",
+        "versionCode": 19,
+        "publishedAt": "2026-10-18T18:37:25.218Z",
+        "apkUrl": "https://github.com/haritzeizagirre/htz-scoreviewer/releases/download/v2.0.18/htz-scoreviewer-v2.0.18.apk",
+        "size": 78046160,
+        "sha256": "21c947b19c364a6e52e42708e7c17e275c82be8f05826d119bae3a4a0a49df67",
         "minHubVersion": "1.0.0",
         "changelog": [
-          "Europa League, Conference League y otras competiciones fuera del plan de Football-Data ya muestran partidos y clasificación reales (respaldo con FotMob, sin token). Los torneos sin datos en vivo muestran la clasificación real en vez de la de ejemplo."
+          "Mejoras de rendimiento"
         ]
       },
       "android": {
