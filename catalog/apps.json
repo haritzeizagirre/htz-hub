@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-18T18:37:25.218Z",
+  "updatedAt": "2026-12-04T00:14:12.045Z",
   "apps": [
     {
       "id": "score-viewer",
@@ -12,15 +12,15 @@
       "category": "deportes",
       "badge": "PRINCIPAL",
       "latest": {
-        "version": "2.0.18",
-        "versionCode": 19,
-        "publishedAt": "2026-10-18T18:37:25.218Z",
-        "apkUrl": "https://github.com/haritzeizagirre/htz-scoreviewer/releases/download/v2.0.18/htz-scoreviewer-v2.0.18.apk",
-        "size": 78046160,
-        "sha256": "21c947b19c364a6e52e42708e7c17e275c82be8f05826d119bae3a4a0a49df67",
+        "version": "2.0.19",
+        "versionCode": 20,
+        "publishedAt": "2026-12-04T00:14:12.045Z",
+        "apkUrl": "https://github.com/haritzeizagirre/htz-scoreviewer/releases/download/v2.0.19/htz-scoreviewer-v2.0.19.apk",
+        "size": 78124068,
+        "sha256": "d56fa91df4aa20b061585e406b902a320fae667325385bbee2e751bb81d937af",
         "minHubVersion": "1.0.0",
         "changelog": [
-          "Mejoras de rendimiento"
+          "Ficha de equipo desde partidos (favoritos, proximo partido, ultimos resultados y jugadores), mejoras UI/UX Android y refactor de servicios"
         ]
       },
       "android": {
